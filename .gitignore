@@ -1,0 +1,61 @@
+# ==============================================================================
+# Environment & Secrets
+# ==============================================================================
+.env
+.env.*
+!.env.example
+
+# ==============================================================================
+# Node.js / Backend / Frontend (React + Vite)
+# ==============================================================================
+node_modules/
+dist/
+build/
+.vite/
+*.tsbuildinfo
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Local uploads (keep directory if needed, ignore uploaded files)
+backend/uploads/*
+uploads/*
+!backend/uploads/.gitkeep
+
+# ==============================================================================
+# Android / Gradle / Kotlin (Mobile_App/KaamConnect)
+# ==============================================================================
+.gradle/
+**/.gradle/
+**/build/
+local.properties
+**/local.properties
+.kotlin/
+**/.kotlin/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.jks
+*.keystore
+.cxx/
+**/.cxx/
+
+# Android Studio / IntelliJ IDEA
+.idea/
+**/.idea/
+*.iml
+**/*.iml
+.navigation/
+
+# ==============================================================================
+# OS & Editor
+# ==============================================================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/

@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #F7F9FC;
+    color: #202B3C;
+  }
+}
+
+.kc-card {
+  @apply bg-white rounded-2xl border border-slate-200/80 shadow-sm;
+}
+
+.kc-btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl bg-[#142B4A] px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#1D3E69] disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.kc-btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl bg-[#2878E5] px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#1C62C4] disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.kc-btn-outline {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-[#202B3C] transition hover:bg-slate-50 disabled:opacity-50;
+}
+
+.kc-input {
+  @apply w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#202B3C] placeholder:text-slate-400 focus:border-[#2878E5] focus:outline-none focus:ring-2 focus:ring-[#2878E5]/20;
+}
